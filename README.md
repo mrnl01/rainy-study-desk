@@ -51,7 +51,3 @@ To make focus time feel like sitting in a rainy café where productivity feels n
 - Cloud sync for data
 
 ---
-
-## 👩‍💻 Made by
-
-Your Name ✨
