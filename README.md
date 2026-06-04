@@ -12,9 +12,6 @@ A cozy study productivity dashboard with Pomodoro timer, break tracking, music p
 - 🎵 Custom music upload + default study music
 - 🌧 Rain ambience sound
 - ⚡ Focus energy challenges
-- 🌙 Cozy café-style UI
-
----
 
 ## 🧠 About the Project
 
@@ -34,12 +31,6 @@ It turns a normal Pomodoro timer into a full **virtual study environment** with 
 ## 🎯 Goal
 
 To make focus time feel like sitting in a rainy café where productivity feels natural and enjoyable.
-
----
-
-## 📸 Preview
-
-(Add screenshot or GIF here)
 
 ---
 
